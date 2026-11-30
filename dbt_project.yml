@@ -1,0 +1,25 @@
+# canada_macro — self-directed dbt + DuckDB starter (Maggie Huang, Nov 2026)
+# Public World Bank data for Canada, 2015-2025. No CEIC data. No API key.
+name: 'canada_macro'
+version: '1.0.0'
+config-version: 2
+profile: 'canada_macro'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+docs-paths: ["docs"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  canada_macro:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

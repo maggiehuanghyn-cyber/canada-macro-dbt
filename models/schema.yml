@@ -1,0 +1,39 @@
+version: 2
+
+models:
+  - name: mart_canada_macro
+    description: One row per year, Canada macro indicators (World Bank, 2015-2025).
+    columns:
+      - name: year
+        description: Calendar year.
+        tests:
+          - unique
+          - not_null
+
+  - name: mart_period_comparison
+    description: Period comparison, 2015-2019 average vs 2020-2025 average. Not an A/B test.
+    columns:
+      - name: period
+        tests:
+          - unique
+          - not_null
+
+seeds:
+  - name: canada_gdp
+    columns:
+      - name: year
+        tests:
+          - not_null
+      - name: indicator
+        tests:
+          - not_null
+  - name: canada_trade
+    columns:
+      - name: year
+        tests:
+          - not_null
+  - name: canada_inflation
+    columns:
+      - name: year
+        tests:
+          - not_null

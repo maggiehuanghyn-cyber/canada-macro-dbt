@@ -1,0 +1,9 @@
+# Copy this file to ~/.dbt/profiles.yml, or run dbt with --profiles-dir .
+# Local DuckDB only — no cloud warehouse, no signup, no server.
+canada_macro:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: canada_macro.duckdb
+      threads: 4
