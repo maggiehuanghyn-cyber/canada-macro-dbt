@@ -41,6 +41,4 @@ Under Projects, not under CEIC:
 
 ## Status
 
-Scaffolded 2026-11-27 (Fri evening, Toronto). Not yet run, no data fetched,
-no GitHub repo created. Affirm / OMERS applications still come first —
-this is a weekend side-track, not a reason to delay the message to Andresa Andrade.
+Completed 2026-11-30. Ran dbt seed / run / test end-to-end on macOS (Python 3.14, dbt 1.12.7) — 3 seeds, 5 models, 8 tests, all passing. Pushed to GitHub.
